@@ -24,5 +24,9 @@ This is a list of the most common errors that we see between users.
 * Please install Extdb3 Conversion first!!, Then go through and add in the Exad files making sure you do not overwrite any Extdb3 Files. 
 * Use these exile.ini additions instead of the ones provided with Exad: <https://gist.github.com/BrettNordin/426b6c866b9606b72d56c69f8aeccbaf>  
 
+## 'collumn name here' doesn't have a default value:
+*  Run this command : SET @@sql_mode = ''; SET @@GLOBAL.sql_mode = '';  
+
+
 
 We will add more to this list as we receive reports. Please remember to Pastebin BOTH your server RPT and your Extdb3 Logs.

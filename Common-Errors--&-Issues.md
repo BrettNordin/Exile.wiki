@@ -15,6 +15,7 @@ This is a list of the most common errors that we see between users.
 ## Server cant find database [exile]
 * This means you missed a step in the installation...
 * In your extdb-3.ini, you misses the step of changing [Default] to [exile]. **THIS IS CASE SENSITIVE!**  
+* Make sure Database= is set to YOUR OWN schema name. eg: Database = Exile_Altis  
 
 ## Server is reporting log files cannot be written to:
 * The files are locked due to you having another instance of the server running in the background. Please check your task manager/process list, and close the other server.

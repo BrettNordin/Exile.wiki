@@ -27,6 +27,12 @@ This is a list of the most common errors that we see between users.
 ## 'collumn name here' doesn't have a default value:
 *  Run this command : SET @@sql_mode = ''; SET @@GLOBAL.sql_mode = '';  
 
+## Garbage Collector is not working:
+* Download the latest exile.ini
+<https://gist.githubusercontent.com/BrettNordin/1945bd81daf52be0113e81bce5451e42/raw/a5acb3cab403b84d45ab0dced2160ab13e898651/sql_custom.ini>  
 
+## Insert*** into database failed received 1 too many inputs
+* Download the latest exile.ini
+<https://gist.githubusercontent.com/BrettNordin/1945bd81daf52be0113e81bce5451e42/raw/a5acb3cab403b84d45ab0dced2160ab13e898651/sql_custom.ini>  
 
 We will add more to this list as we receive reports. Please remember to Pastebin BOTH your server RPT and your Extdb3 Logs.
